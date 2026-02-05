@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visa Status Enquiry | Kuwait</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Cairo',Arial,sans-serif;
+      background:#f2f4f7;
+      color:#333;
+    }
+
+    /* HEADER */
+    .header{
+      background:#0b3c5d;
+      color:#fff;
+      padding:12px 16px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .logo img{
+      height:32px;
+      width:auto;
+    }
+    .title{
+      font-size:14px;
+      line-height:1.25;
+      white-space:nowrap;
+    }
+
+    /* MAIN */
+    .main{
+      padding:28px 12px;
+      display:flex;
+      justify-content:center;
+    }
+    .card{
+      width:100%;
+      max-width:420px;
+      background:#fff;
+      border-radius:8px;
+      padding:24px 20px;
+      box-shadow:0 3px 10px rgba(0,0,0,.15);
+      text-align:center;
+    }
+    .title-ar{
+      font-size:20px;
+      font-weight:600;
+      margin-bottom:6px;
+    }
+    .title-en{
+      font-size:14px;
+      color:#555;
+      margin-bottom:22px;
+    }
+
+    .service-btn{
+      display:block;
+      text-decoration:none;
+      background:#0b3c5d;
+      color:#fff;
+      padding:16px;
+      border-radius:6px;
+      font-size:15px;
+      transition:.2s;
+    }
+    .service-btn span{
+      display:block;
+      font-size:12px;
+      opacity:.9;
+      margin-top:4px;
+    }
+    .service-btn:hover{background:#072c45}
+
+    .note{
+      margin-top:18px;
+      font-size:12px;
+      color:#666;
+      line-height:1.5;
+    }
+
+    /* FOOTER */
+    .footer{
+      text-align:center;
+      font-size:12px;
+      color:#777;
+      margin:22px 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Flag_of_Kuwait.svg" alt="Kuwait Flag">
+      <div class="title">
+        وزارة الكويت<br>
+        Ministry of Kuwait
+      </div>
+    </div>
+    <div>عربي | EN</div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="card">
+      <div class="title-ar">خدمة التأشيرة</div>
+      <div class="title-en">Visa Services</div>
+
+      <a class="service-btn" href="#">
+        حالة التأشيرة
+        <span>Visa Status Enquiry</span>
+      </a>
+
+      <div class="note">
+        This page is for demonstration purposes only.<br>
+        No real visa data is processed or stored.
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    © Demo Portal – eServices Interface
+  </div>
+
+</body>
+</html>
